@@ -56,6 +56,7 @@ nav = [
     { "Local Cron" = "features/local-cron.md" },
     { "Remote Servers" = "features/remote-servers.md" },
     { "Search" = "features/search.md" },
+    { "Notifications (design)" = "features/notifications.md" },
   ] },
 ]
 

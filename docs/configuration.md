@@ -48,3 +48,9 @@ crontab_user = "username"
 ```
 
 Passwords are **never stored in plain text**, they are encrypted with `bcrypt` before being written to disk.
+
+---
+
+## Future: notifications on job failure
+
+Cronboard does not yet notify you when a cron job fails. A design for an optional notification daemon and how to activate it from Cronboard is described in [Notifications (design)](features/notifications.md). That document compares approaches (wrapper, log watcher, etc.), recommends a direction, and outlines config and edge cases for a future implementation.
